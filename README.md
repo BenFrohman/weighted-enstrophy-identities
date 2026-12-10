@@ -2,6 +2,17 @@
 
 [![certify.yml](https://github.com/BenFrohman/weighted-enstrophy-identities/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/weighted-enstrophy-identities/actions/workflows/certify.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47188263938-d66153ec/](certificates/kernel-certificate-run47188263938-d66153ec/) holds the unmodified CI artifact from [run 47188263938](https://github.com/BenFrohman/weighted-enstrophy-identities/actions/runs/47188263938) on commit `d66153ec` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (8273 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 115 theorems in 8 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 9 of 9 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 44034090289) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `57ab6dd`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **101 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 8 of 8 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/weighted-enstrophy-identities/actions/runs/43937829839)).
@@ -114,3 +125,9 @@ What is proved vs. conditional: The balance identities are proved for the class 
 ## Citation
 
 Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button).
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Enstrophy and Weighted-Enstrophy Balance Identities on T3: a Lean 4 Formalization: concept DOI (all versions) [10.5281/zenodo.23905373](https://doi.org/10.5281/zenodo.23905373); current version v1.0.1.1 (2026-11-02) [10.5281/zenodo.23905392](https://doi.org/10.5281/zenodo.23905392).
