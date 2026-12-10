@@ -9,3 +9,10 @@ authors:
     email: "frohmanbenjamin@gmail.com"
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/weighted-enstrophy-identities"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23905373
+    description: 'Zenodo concept DOI (all versions): Enstrophy and Weighted-Enstrophy Balance Identities on T3: a Lean 4 Formalization'
+  - type: doi
+    value: 10.5281/zenodo.23905392
+    description: 'Zenodo current version v1.0.1.1 (2026-11-02): Enstrophy and Weighted-Enstrophy Balance Identities on T3: a Lean 4 Formalization'
